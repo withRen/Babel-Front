@@ -1,0 +1,48 @@
+<section
+  class="relative isolate flex min-h-screen items-center justify-center overflow-hidden px-6 py-24"
+>
+  <div
+    aria-hidden="true"
+    class="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,var(--color-encre-clair),var(--color-encre)_70%)] to-encre"
+  ></div>
+
+  <div class="mx-auto flex max-w-3xl flex-col items-center text-center">
+    <p
+      class="text-sm tracking-[0.3em] text-or uppercase [animation-delay:0ms] motion-safe:animate-apparition"
+    >
+      Une bibliothèque infinie
+    </p>
+
+    <h1
+      class="mt-6 font-display text-5xl leading-tight font-semibold text-balance text-papier [animation-delay:120ms] motion-safe:animate-apparition sm:text-7xl"
+    >
+      La Bibliothèque de <span class="text-or">Babel</span>
+    </h1>
+
+    <p
+      class="mt-6 max-w-xl text-lg text-pretty text-papier-voile [animation-delay:240ms] motion-safe:animate-apparition"
+    >
+      Chaque page a son adresse. Cherchez un texte, ouvrez une page au hasard, annotez ce que vous
+      lisez et explorez les collections du réseau.
+    </p>
+
+    <div
+      class="mt-10 flex flex-wrap justify-center gap-4 [animation-delay:360ms] motion-safe:animate-apparition"
+    >
+      <button
+        type="button"
+        class="cursor-pointer rounded-full bg-or px-7 py-3 font-medium text-encre transition-colors hover:bg-or-vif focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-or-vif"
+        (click)="rechercher.emit()"
+      >
+        Rechercher un texte
+      </button>
+      <button
+        type="button"
+        class="cursor-pointer rounded-full border border-papier-voile/40 px-7 py-3 font-medium text-papier transition-colors hover:border-or hover:text-or focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-or-vif"
+        (click)="auHasard.emit()"
+      >
+        Ouvrir une page au hasard
+      </button>
+    </div>
+  </div>
+</section>
