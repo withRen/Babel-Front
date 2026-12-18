@@ -3,7 +3,7 @@
 Interface web de la bibliothèque **Babel** (projet BUT MMI 3, ressource R5.05), construite avec Angular et Tailwind CSS.
 Elle consomme l'API du back [laravel-babel](https://github.com/withRen/laravel-babel) (contrat `docs/openapi.yaml`, jetons Bearer Sanctum, routes `/api/v1` et `/api/v1/app`).
 
-> **État du dépôt (18/12/2026)** : le projet Angular n'est pas encore importé ici. Les sections ci-dessous décrivent la cible ; les commandes sont celles du squelette `frontend/` du dépôt laravel-babel et seront à revérifier dès que le code arrive.
+> **État du dépôt (18/12/2026)** : le squelette Angular 22 + Tailwind (généré avec Angular CLI 22.2.7) est importé et se construit ; le build et les 2 tests de base passent. Aucun écran métier n'est encore écrit.
 
 ## Prérequis
 
@@ -48,10 +48,9 @@ Les tests unitaires utilisent Vitest via `ng test`.
 
 ## Limites connues
 
-- Dépôt encore vide de code Angular : rien n'est lançable tant que le squelette n'est pas importé.
-- Aucun écran ni appel d'API n'est écrit à ce jour.
+- Squelette seulement : aucun écran ni appel d'API n'est écrit à ce jour.
+- L'URL de l'API n'est pas encore configurée dans le code.
 - L'authentification suivra le contrat : jetons Bearer (pas de cookies de session) ; l'OAuth n'est pas prévu pour l'instant.
-- Variables d'environnement et URL de l'API à fixer avec le premier commit de code.
 
 ## Organisation Git
 
