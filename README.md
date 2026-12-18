@@ -7,7 +7,7 @@ Elle consomme l'API du back [laravel-babel](https://github.com/withRen/laravel-b
 
 ## Prérequis
 
-- Node.js ≥ 22 (LTS) et npm 10 (`packageManager` du squelette : npm@10.9.9)
+- Node.js 22.22 ou plus (ou 24.15 ou plus) et npm 10 (`packageManager` du squelette : npm@10.9.9)
 - Angular 22 (installé via les dépendances du projet, pas de CLI globale : on utilise `npx ng`)
 - Tailwind CSS 4 (via `@tailwindcss/postcss`, déjà dans les dépendances)
 - Le back [laravel-babel](https://github.com/withRen/laravel-babel) lancé en local (par défaut sur `http://localhost:8000`) pour avoir des données
@@ -22,10 +22,10 @@ npm install
 
 ## Variables d'environnement
 
-Aucune variable n'est définie pour l'instant. Angular ne lit pas de fichier `.env` : l'adresse de l'API se configurera dans les fichiers `environment` du projet, à créer avec le code.
+Aucune variable n'est définie pour l'instant. Angular ne lit pas de fichier `.env` : l'adresse de l'API se configurera dans `src/environments/environment.ts`, à créer avec le code. Tout ce qui part dans le navigateur est public.
 
-| Paramètre | Rôle |
-| --- | --- |
+| Paramètre    | Rôle                                                           |
+| ------------ | -------------------------------------------------------------- |
 | URL de l'API | Adresse de base du back (racine de `/api/v1` et `/api/v1/app`) |
 
 Ne jamais committer de secret ni de jeton (`.env` est ignoré par Git).
@@ -36,7 +36,7 @@ Ne jamais committer de secret ni de jeton (`.env` est ignoré par Git).
 npm start
 ```
 
-Le serveur de développement répond sur http://localhost:4200. Pour un build de production : `npm run build` (résultat dans `dist/`).
+Le serveur de développement répond sur http://localhost:4200. Pour un build de production : `npm run build` (résultat dans `dist/babel-front/browser`, application sans rendu serveur).
 
 ## Lancer les tests
 
